@@ -1,12 +1,4 @@
-<img width="682" height="806" alt="image" src="https://github.com/user-attachments/assets/1c396ba0-36c1-4aad-9cfb-a1cb8df647f8" /><div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img src="./dark.svg" alt="Yaashini C - Full Stack Developer specialising in React.js, Java Spring Boot, UI/UX design and data analytics" width="100%">
-</picture>
-
-</div>
 
 ## 👋 Hi, I'm Yaashini
 
