@@ -93,7 +93,7 @@ A secure finance app where users record, categorise and monitor expenses and inc
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--yaashini.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](portfolio-peach-psi-10.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--yaashini.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-peach-psi-10.vercel.app/)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yaashini%20C-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yaashini-c-083417351)
 
