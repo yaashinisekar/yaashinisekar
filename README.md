@@ -1,5 +1,9 @@
 
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./dark.svg" alt="Yaashini C - Full Stack Developer specialising in React.js, Java Spring Boot, UI/UX design and data analytics" width="100%">
+</picture>
 ## 👋 Hi, I'm Yaashini
 
 I'm a **B.Tech Information Technology student** at Sri Krishna College of Engineering and Technology (2023–2027, CGPA 8.0) based in **Coimbatore, Tamil Nadu**.
